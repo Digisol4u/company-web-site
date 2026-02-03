@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Blog | BrandBuzz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 60px;
+        }
+
+        .blog-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+        }
+
+        .blog-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .blog-img {
+            height: 200px;
+            background: #eee;
+        }
+
+        .blog-content {
+            padding: 25px;
+        }
+
+        .blog-date {
+            font-size: 14px;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+
+        .blog-card h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="logo">
+                <img src="assets/digilog.jpeg" alt="BrandBuzz logo" class="site-logo" style="height:40px;object-fit:contain;">
+                <span class="logo-text">BrandBuzz</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li>
+                    <a href="services.html" class="dropdown-toggle">Services</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="ui-ux-design.html">UI/UX Design</a></li>
+                        <li><a href="web-development.html">Web Development</a></li>
+                        <li><a href="app-development.html">App Development</a></li>
+                        <li><a href="crm-development.html">CRM Solutions</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="products.html" class="dropdown-toggle">Products</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="pest-control.html">Pest Control Management</a></li>
+                        <li><a href="algotel.html">Algotel</a></li>
+                        <li><a href="plugins.html">Plugins</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact.html">Contact us</a></li>
+                <li><a href="blog.html" class="active">Blog</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section container fade-in" style="padding-top: 150px;">
+            <h1 class="section-title text-center">Our <span class="highlight">Blog</span></h1>
+            <p class="section-subtitle text-center">Expert insights and latest trends from the digital world.</p>
+
+            <div class="blog-grid">
+                <div class="blog-card reveal-up">
+                    <div class="blog-img"
+                        style="background: url('https://picsum.photos/400/200?random=1') center/cover;"></div>
+                    <div class="blog-content">
+                        <p class="blog-date">Feb 01, 2025</p>
+                        <h3>How to Improve Your SEO Rankings in 2025</h3>
+                        <p>Discover the latest strategies and algorithmic changes you need to know.</p>
+                        <a href="#" class="read-more" style="margin-top: 15px; display: block;">Read More →</a>
+                    </div>
+                </div>
+                <div class="blog-card reveal-up" style="--delay: 0.2s">
+                    <div class="blog-img"
+                        style="background: url('https://picsum.photos/400/200?random=2') center/cover;"></div>
+                    <div class="blog-content">
+                        <p class="blog-date">Jan 28, 2025</p>
+                        <h3>The Power of Viral Marketing Campaigns</h3>
+                        <p>Case studies on how brand awareness can skyrocket with minimal budget.</p>
+                        <a href="#" class="read-more" style="margin-top: 15px; display: block;">Read More →</a>
+                    </div>
+                </div>
+                <div class="blog-card reveal-up" style="--delay: 0.4s">
+                    <div class="blog-img"
+                        style="background: url('https://picsum.photos/400/200?random=3') center/cover;"></div>
+                    <div class="blog-content">
+                        <p class="blog-date">Jan 15, 2025</p>
+                        <h3>10 UX Trends to Watch This Year</h3>
+                        <p>From glassmorphism to dark mode implementation best practices.</p>
+                        <a href="#" class="read-more" style="margin-top: 15px; display: block;">Read More →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
